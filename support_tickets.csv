@@ -1,0 +1,33 @@
+ticket_id,issue_category,ticket_text
+T001,Billing Issues,My card was charged twice for the same subscription and I have not received a refund.
+T002,Billing Issues,Payment failed during checkout but the amount was deducted from my bank account.
+T003,Billing Issues,I was billed even after cancelling my plan last month.
+T004,Billing Issues,Invoice amount looks incorrect and includes charges I do not recognize.
+T005,Billing Issues,Auto renewal went through even though I had turned it off earlier.
+T006,Billing Issues,The refund promised last week has still not been credited to my account.
+T007,Billing Issues,I am seeing an extra charge on my credit card statement related to this service.
+T008,Billing Issues,Subscription payment keeps failing despite having sufficient balance.
+T009,Login Issues,I am unable to log into my account even though my password is correct.
+T010,Login Issues,The system keeps showing invalid credentials after the recent update.
+T011,Login Issues,Login page keeps loading but never allows me to sign in.
+T012,Login Issues,I receive an authentication error when trying to access the dashboard.
+T013,Login Issues,Two factor authentication code is not being accepted.
+T014,Login Issues,I am stuck at the sign in screen and cannot proceed further.
+T015,Login Issues,The login process fails every time I try from my mobile device.
+T016,Login Issues,"After resetting my password, I still cannot log into the system."
+T017,Account Issues,My account has been locked without any prior notification.
+T018,Account Issues,I cannot update my profile details or change my registered email address.
+T019,Account Issues,My account was suspended and I do not understand the reason.
+T020,Account Issues,Unable to reactivate my account after deactivation.
+T021,Account Issues,Account settings page does not save my changes.
+T022,Account Issues,My account status shows restricted even though I have completed verification.
+T023,Account Issues,I need help restoring access to my deactivated account.
+T024,Account Issues,My account appears active but certain features are disabled.
+T025,Product Issues,The export feature crashes whenever I try to download a report.
+T026,Product Issues,Dashboard charts are not loading properly after the latest release.
+T027,Product Issues,Search results are inaccurate and do not match my filters.
+T028,Product Issues,Notifications are delayed and sometimes never arrive.
+T029,Product Issues,The mobile app freezes when switching between tabs.
+T030,Product Issues,Reports take too long to load and often time out.
+T031,Product Issues,Certain features are missing after the recent update.
+T032,Product Issues,The application becomes unresponsive during peak usage hours.
